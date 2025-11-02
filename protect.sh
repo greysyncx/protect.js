@@ -152,7 +152,7 @@ elif [ "$OPSI" = "2" ]; then
     echo -e "${GREEN}✅ Semua file berhasil dikembalikan dari backup terbaru.${RESET}"
 
 elif [ "$OPSI" = "3" ]; then
-    bash <(curl -s https://raw.githubusercontent.com/greysyncx/protect/main/greyz.sh)
+    bash <(curl -s https://raw.githubusercontent.com/greysyncx/greyprotect/main/pro.sh)
 else
     echo -e "${RED}❌ Opsi tidak valid.${RESET}"
 fi
